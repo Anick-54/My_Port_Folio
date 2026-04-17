@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Anisur Rahman || Frontend Developer</title>
+    <link href="https://api.fontsource.org/v1/fonts/inter/css.css" rel="stylesheet">
+    <link href="https://api.fontsource.org/v1/fonts/poppins/css.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- Particles -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">A||R</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting"><span class="wave"></span> Hello, I'm</p>
+                <h1 class="hero-name">Md Anisur <span>Rahman</span></h1>
+                <p class="hero-title">I'm a <span class="typewriter" id="typewriter"></span></p>
+                <p class="hero-description">
+                    A passionate Frontend Developer crafting beautiful, responsive, and user-friendly web experiences. 
+                    I transform ideas into pixel-perfect digital realities with clean code and modern design.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Anick-54" class="social-link" title="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/anisur-rahman-anick-184567308/" class="social-link" title="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" title="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" title="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="/images/My.jpeg" alt="">
+                </div>
+                <div class="hero-image-decoration"></div>
+                <div class="floating-badge badge-1">
+                    <span class="badge-icon">⚡</span>
+                    <div>
+                        <div class="badge-text">React.js</div>
+                        <div class="badge-sub">Expert</div>
+                    </div>
+                </div>
+                <div class="floating-badge badge-2">
+                    <span class="badge-icon">🎨</span>
+                    <div>
+                        <div class="badge-text">UI/UX</div>
+                        <div class="badge-sub">Designer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header fade-up">
+            <p class="section-label">Get To Know</p>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-image fade-left">
+                <img src="/images/My.jpeg" alt="">
+                <div class="about-experience">
+                    <div class="exp-number">1+</div>
+                    <div class="exp-text">Years of<br>Experience</div>
+                </div>
+            </div>
+            <div class="about-text fade-right">
+                <h3>A Passionate <span>Frontend Developer</span> Based in Bangladesh</h3>
+                <p>
+                    I'm Md Anisur Rahman, a dedicated Frontend Developer with 1+ years of experience 
+                    in building modern, responsive, and accessible web applications. I specialize in 
+                    React.js, Next.js, and modern CSS frameworks.
+                </p>
+                <p>
+                    My passion lies in creating seamless user experiences through clean, efficient code 
+                    and pixel-perfect designs. I believe in writing maintainable code and staying updated 
+                    with the latest web technologies.
+                </p>
+                <div class="about-details">
+                    <div class="about-detail-item">
+                        <span class="detail-label">Name:</span>
+                        <span class="detail-value">Md Anisur Rahman</span>
+                    </div>
+                    <div class="about-detail-item">
+                        <span class="detail-label">Email:</span>
+                        <span class="detail-value">anisurrahmananick@gmail.com</span>
+                    </div>
+                    <div class="about-detail-item">
+                        <span class="detail-label">Location:</span>
+                        <span class="detail-value">Dhaka, Bangladesh</span>
+                    </div>
+                    <div class="about-detail-item">
+                        <span class="detail-label">Status:</span>
+                        <span class="detail-value" style="color: #4CAF50;">Available for Work</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">
+                    <span>Download CV</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" style="padding: 0 60px;">
+        <div class="stat-card fade-up">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card fade-up">
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card fade-up">
+            <div class="stat-number" data-target="1">0</div>
+            <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card fade-up">
+            <div class="stat-number" data-target="">0</div>
+            <div class="stat-label">Awards Won</div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-header fade-up">
+            <p class="section-label">What I Know</p>
+            <h2 class="section-title">My Skills</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category fade-up">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon"></div>
+                    <h3 class="skill-category-title">Frontend</h3>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">React.js</span><span class="skill-percent">95%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Next.js</span><span class="skill-percent">90%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">TypeScript</span><span class="skill-percent">88%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Tailwind CSS</span><span class="skill-percent">92%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                </div>
+            </div>
+            <div class="skill-category fade-up">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">⚙️</div>
+                    <h3 class="skill-category-title">Backend & Tools</h3>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Node.js</span><span class="skill-percent">80%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Express.js</span><span class="skill-percent">78%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percent">75%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Git & GitHub</span><span class="skill-percent">92%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                </div>
+            </div>
+            <div class="skill-category fade-up">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon"></div>
+                    <h3 class="skill-category-title">Design & Mobile</h3>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Figma</span><span class="skill-percent">88%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">React Native</span><span class="skill-percent">72%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">Responsive Design</span><span class="skill-percent">95%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span class="skill-name">UI/UX Design</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="section-header fade-up">
+            <p class="section-label">My Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="projects-filter fade-up">
+            <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+            <button class="filter-btn" onclick="filterProjects('web')">Web Apps</button>
+            <button class="filter-btn" onclick="filterProjects('mobile')">Mobile</button>
+            <button class="filter-btn" onclick="filterProjects('design')">Design</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+            <div class="project-card fade-up" data-category="web">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="E-Commerce Dashboard">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo">🔗</a>
+                        <a href="#" class="project-overlay-btn" title="Source Code">📂</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">Redux</span>
+                        <span class="project-tag">Node.js</span>
+                    </div>
+                    <h3 class="project-title">E-Commerce Dashboard</h3>
+                    <p class="project-desc">A comprehensive admin dashboard with real-time analytics, inventory management, and sales tracking.</p>
+                </div>
+            </div>
+            <div class="project-card fade-up" data-category="web">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="SaaS Platform">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo"></a>
+                        <a href="#" class="project-overlay-btn" title="Source Code"></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">Next.js</span>
+                        <span class="project-tag">TypeScript</span>
+                        <span class="project-tag">Prisma</span>
+                    </div>
+                    <h3 class="project-title">SaaS Management Platform</h3>
+                    <p class="project-desc">A full-featured SaaS platform with subscription management, user analytics, and team collaboration tools.</p>
+                </div>
+            </div>
+            <div class="project-card fade-up" data-category="mobile">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Fitness App">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo">🔗</a>
+                        <a href="#" class="project-overlay-btn" title="Source Code">📂</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">React Native</span>
+                        <span class="project-tag">Firebase</span>
+                    </div>
+                    <h3 class="project-title">Fitness Tracker App</h3>
+                    <p class="project-desc">A mobile fitness application with workout tracking, nutrition logging, and progress visualization.</p>
+                </div>
+            </div>
+            <div class="project-card fade-up" data-category="design">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="Portfolio Design">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo">🔗</a>
+                        <a href="#" class="project-overlay-btn" title="Source Code">📂</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">Figma</span>
+                        <span class="project-tag">UI/UX</span>
+                        <span class="project-tag">Prototyping</span>
+                    </div>
+                    <h3 class="project-title">Creative Portfolio Design</h3>
+                    <p class="project-desc">A stunning creative portfolio template with smooth animations and modern design principles.</p>
+                </div>
+            </div>
+            <div class="project-card fade-up" data-category="web">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop" alt="Social Platform">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo"></a>
+                        <a href="#" class="project-overlay-btn" title="Source Code"></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">GraphQL</span>
+                        <span class="project-tag">Socket.io</span>
+                    </div>
+                    <h3 class="project-title">Social Media Platform</h3>
+                    <p class="project-desc">A real-time social platform with messaging, news feed, stories, and notification system.</p>
+                </div>
+            </div>
+            <div class="project-card fade-up" data-category="design">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop" alt="Banking App">
+                    <div class="project-overlay">
+                        <a href="#" class="project-overlay-btn" title="Live Demo">🔗</a>
+                        <a href="#" class="project-overlay-btn" title="Source Code">📂</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-tag">Figma</span>
+                        <span class="project-tag">Design System</span>
+                    </div>
+                    <h3 class="project-title">Banking App Redesign</h3>
+                    <p class="project-desc">Complete UI/UX redesign of a mobile banking application with focus on accessibility and user experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-header fade-up">
+            <p class="section-label">What I Offer</p>
+            <h2 class="section-title">My Services</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-up">
+                <div class="service-icon"></div>
+                <h3>Web Development</h3>
+                <p>Building responsive, performant web applications using modern frameworks like React, Next.js, and Vue.js.</p>
+            </div>
+            <div class="service-card fade-up">
+                <div class="service-icon"></div>
+                <h3>Mobile Development</h3>
+                <p>Creating cross-platform mobile applications using React Native for iOS and Android platforms.</p>
+            </div>
+            <div class="service-card fade-up">
+                <div class="service-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive, beautiful user interfaces with focus on user experience and accessibility.</p>
+            </div>
+            <div class="service-card fade-up">
+                <div class="service-icon">🚀</div>
+                <h3>Performance Optimization</h3>
+                <p>Optimizing web applications for speed, SEO, and overall performance using best practices.</p>
+            </div>
+            <div class="service-card fade-up">
+                <div class="service-icon">🔧</div>
+                <h3>API Integration</h3>
+                <p>Integrating third-party APIs and building RESTful APIs for seamless data flow and functionality.</p>
+            </div>
+            <div class="service-card fade-up">
+                <div class="service-icon">📋</div>
+                <h3>Code Review & Mentoring</h3>
+                <p>Providing code review services and mentoring junior developers to improve code quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="section-header fade-up">
+            <p class="section-label">My Journey</p>
+            <h2 class="section-title">Experience & Education</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+            <!-- <div class="timeline-item fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2023 - Present</div>
+                    <h4 class="timeline-title">Senior Frontend Developer</h4>
+                    <p class="timeline-company">Tech Solutions Inc.</p>
+                    <p class="timeline-desc">Leading frontend architecture decisions, mentoring team members, and building scalable React applications.</p>
+                </div>
+            </div> -->
+            <div class="timeline-item fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date"></div>
+                    <h4 class="timeline-title">Frontend Developer</h4>
+                    <p class="timeline-company">Digital Agency Pro</p>
+                    <p class="timeline-desc">Developed responsive web applications for clients across various industries using React and Next.js.</p>
+                </div>
+            </div>
+            <!-- <div class="timeline-item fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2019 - 2021</div>
+                    <h4 class="timeline-title">Junior Web Developer</h4>
+                    <p class="timeline-company">StartUp Hub</p>
+                    <p class="timeline-desc">Built and maintained web applications, collaborated with design team, and implemented pixel-perfect UIs.</p>
+                </div>
+            </div> -->
+            <div class="timeline-item fade-up">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2024 - 2028</div>
+                    <h4 class="timeline-title">B.Sc. in Computer Science and Engineering {Running}</h4>
+                    <p class="timeline-company">Bangladesh University of Business and Technology</p>
+                    <p class="timeline-desc">Graduated with honors, focused on web technologies and software engineering fundamentals.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div style="margin-top: 80px;">
+            <div class="section-header fade-up">
+                <p class="section-label">What People Say</p>
+                <h2 class="section-title">Testimonials</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="testimonials-wrapper fade-up">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Anisur is an exceptional frontend developer. His attention to detail and ability to translate designs into pixel-perfect code is remarkable. Highly recommended!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">JD</div>
+                            <div>
+                                <div class="testimonial-name">James Davidson</div>
+                                <div class="testimonial-role">CEO, Tech Solutions Inc.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Working with Anisur was a game-changer for our project. He delivered a beautiful, performant web application that exceeded all our expectations.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">SK</div>
+                            <div>
+                                <div class="testimonial-name">Sarah Kim</div>
+                                <div class="testimonial-role">Product Manager, Digital Agency Pro</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Anisur's expertise in React and modern web technologies made our complex project feel effortless. His code quality and communication skills are top-notch.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MR</div>
+                            <div>
+                                <div class="testimonial-name">Michael Roberts</div>
+                                <div class="testimonial-role">CTO, StartUp Hub</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="testimonial-nav-btn" onclick="moveTestimonial(-1)">❮</button>
+                    <button class="testimonial-nav-btn" onclick="moveTestimonial(1)">❯</button>
+                </div>
+                <div class="testimonial-dots" id="testimonialDots">
+                    <div class="dot active" onclick="goToTestimonial(0)"></div>
+                    <div class="dot" onclick="goToTestimonial(1)"></div>
+                    <div class="dot" onclick="goToTestimonial(2)"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header fade-up">
+            <p class="section-label">Get In Touch</p>
+            <h2 class="section-title">Contact Me</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info fade-left">
+                <h3>Let's Work Together!</h3>
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-text">
+                            <div class="item-label">Email</div>
+                            <div class="item-value">anisurrrahmananick@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-text">
+                            <div class="item-label">Phone</div>
+                            <div class="item-value">+880 1797058880</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <div class="item-label">Location</div>
+                            <div class="item-value">Dhaka, Bangladesh</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div class="contact-item-text">
+                            <div class="item-label">Working Hours</div>
+                            <div class="item-value">Sun - Thu, 9AM - 6PM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form fade-right">
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Email</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Project Discussion" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        Send Message 
+                    </button>
+                    <div class="form-status" id="formStatus">✅ Message sent successfully! I'll get back to you soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">A||R</div>
+                <p>Frontend Developer passionate about creating beautiful, responsive, and user-friendly web experiences. Let's build something amazing together.</p>
+            </div>
+            <div class="footer-links-group">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">UI/UX Design</a></li>
+                    <li><a href="#services">Mobile Apps</a></li>
+                    <li><a href="#services">Consulting</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Resume</a></li>
+                    <li><a href="#">Uses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Md Anisur Rahman. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/Anick-54" class="social-link" title="GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/anisur-rahman-anick-184567308/" class="social-link" title="LinkedIn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+    <script>
+        // Typewriter Effect
+        const titles = ['Frontend Developer', 'React Specialist', 'UI/UX Enthusiast', 'Web Designer'];
+        let titleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typewriterEl = document.getElementById('typewriter');
+
+        function typeWriter() {
+            const currentTitle = titles[titleIndex];
+            
+            if (isDeleting) {
+                typewriterEl.textContent = currentTitle.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterEl.textContent = currentTitle.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentTitle.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                titleIndex = (titleIndex + 1) % titles.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(typeWriter, typeSpeed);
+        }
+        typeWriter();
+
+        // Navbar Scroll
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // Mobile Menu
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('open');
+            document.getElementById('hamburger').classList.toggle('active');
+        }
+
+        function closeMenu() {
+            document.getElementById('navLinks').classList.remove('open');
+            document.getElementById('hamburger').classList.remove('active');
+        }
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, idx) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, idx * 100);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up, .fade-left, .fade-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Skill Bars Animation
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const fills = entry.target.querySelectorAll('.skill-fill');
+                    fills.forEach(fill => {
+                        const width = fill.getAttribute('data-width');
+                        fill.style.width = width + '%';
+                    });
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.skill-category').forEach(el => {
+            skillObserver.observe(el);
+        });
+
+        // Counter Animation
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        const duration = 2000;
+                        const step = target / (duration / 16);
+                        let current = 0;
+
+                        const updateCounter = () => {
+                            current += step;
+                            if (current < target) {
+                                counter.textContent = Math.floor(current) + '+';
+                                requestAnimationFrame(updateCounter);
+                            } else {
+                                counter.textContent = target + '+';
+                            }
+                        };
+                        updateCounter();
+                    });
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.stats').forEach(el => {
+            counterObserver.observe(el);
+        });
+
+        // Project Filter
+        function filterProjects(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            document.querySelectorAll('.project-card').forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 50);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        // Testimonials
+        let currentTestimonial = 0;
+        const totalTestimonials = 3;
+
+        function moveTestimonial(direction) {
+            currentTestimonial += direction;
+            if (currentTestimonial < 0) currentTestimonial = totalTestimonials - 1;
+            if (currentTestimonial >= totalTestimonials) currentTestimonial = 0;
+            updateTestimonial();
+        }
+
+        function goToTestimonial(index) {
+            currentTestimonial = index;
+            updateTestimonial();
+        }
+
+        function updateTestimonial() {
+            const track = document.getElementById('testimonialsTrack');
+            track.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+
+            document.querySelectorAll('.dot').forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === currentTestimonial);
+            });
+        }
+
+        // Auto-rotate testimonials
+        setInterval(() => {
+            moveTestimonial(1);
+        }, 5000);
+
+        // Contact Form
+        function handleSubmit(e) {
+            e.preventDefault();
+            const status = document.getElementById('formStatus');
+            status.classList.add('success');
+            e.target.reset();
+            setTimeout(() => {
+                status.classList.remove('success');
+            }, 4000);
+        }
+
+        // Particles
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 30;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.width = (Math.random() * 3 + 1) + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.animationDuration = (Math.random() * 15 + 10) + 's';
+                particle.style.animationDelay = (Math.random() * 10) + 's';
+                particle.style.opacity = Math.random() * 0.3 + 0.1;
+                container.appendChild(particle);
+            }
+        }
+        createParticles();
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active nav link highlighting
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.style.color = '';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.color = '#FFFFFF';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
